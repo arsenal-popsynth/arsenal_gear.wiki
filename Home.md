@@ -1,1 +1,1 @@
-Welcome to the pop-synth wiki! Here we will document all of the details of the different population synthesis techniques we employ.
+Welcome to the `arsenal` wiki! Here we will document all of the details of the different population synthesis techniques we employ.
