@@ -1,0 +1,1 @@
+It seems like a decent database of yields was compiled as part of [Chempy](https://github.com/jan-rybizki/Chempy) so that will be good to take a look at.
