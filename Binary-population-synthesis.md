@@ -1,0 +1,1 @@
+References about binary population synthesis models go here. Currently, most codes including binaries are based on the observations compiled by [Moe & di Stefano (2017)](https://ui.adsabs.harvard.edu/abs/2017ApJS..230...15M/abstract).
