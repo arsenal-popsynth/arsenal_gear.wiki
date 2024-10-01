@@ -45,7 +45,7 @@
 ## Woosley & Heger 2015
 
 - pre-supernova evolution of non-rotating stars of solar metallicity between masses of $6.5-13.5 \text{ M}_\odot$
-- $\text{X = 0.711, Y = 0.274, Z = 0.015}$ - Hydrogen mass fraction, helium mass fraction, and metal mass fraction taken to be solar abundance, respectively (from [Lodders (2003)](https://ui.adsabs.harvard.edu/abs/2003ApJ...591.1220L/abstract))
+- $\text{X = 0.711, Y = 0.274, Z = 0.015}$ - Hydrogen mass fraction, helium mass fraction, and metal mass fraction taken to be solar abundance, respectively (from [Lodders 2003](https://ui.adsabs.harvard.edu/abs/2003ApJ...591.1220L/abstract))
 - stars below 7 solar masses end their lives as carbon-oxygen white dwarfs, and $7-9 \text{M}_\odot$ stars as oxygen-neon white dwarfs or electron capture SNe
 - link: [Woosley & Heger 2015](https://ui.adsabs.harvard.edu/abs/2015ApJ...810...34W/abstract)
 
