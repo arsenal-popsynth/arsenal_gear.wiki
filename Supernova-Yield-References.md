@@ -35,7 +35,7 @@
 
 - present nucleosynthesis yields as functions of mass, metallicity, and explosion energy
 - take into account hypernovae (HNe), where the kinetic energy is $\gtrapprox 10 \times 10^{51}$ ergs, as well as faint, lowe energy SNe
-- stars more massive than ~$25 \text M_\odot$ form a black hole at the end of their evolution where non-rotating black holes are likely to have collapsed "quietly" ejecting a small amount of heavy elements, where stars with rotating black holes are likely to give rise to hypernovae
+- stars more massive than $\sim 25 \text M_\odot$ form a black hole at the end of their evolution where non-rotating black holes are likely to have collapsed "quietly" ejecting a small amount of heavy elements, where stars with rotating black holes are likely to give rise to hypernovae
 - they suggest that the hypernova progenitors might form therapidly rotating cores by spiraling-in of a companion star in a binary system
 - yields for a mass grid of $\text{M = 13, 15, 18, 20, 25, 30, 40 M}_\odot$, and a metallicity grid of $\text{Z = 0, 0.001, 0.004, 0.02}$
 - the large Zn and Co abundances and the small Mn and Cr abundances observed in very metal-poor stars can be better explained by introducing HNe
