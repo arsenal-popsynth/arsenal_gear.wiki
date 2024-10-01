@@ -17,7 +17,7 @@
 
 ## Koichi et al. 1999
 
-- detailed yields for Chandrasekhar mass ($\mathrm{1.38 M_\odot}$) models (Type Ia SNe)
+- detailed yields for Chandrasekhar mass $(\mathrm{1.38 M_\odot})$ models (Type Ia SNe)
 - 7 different models with explosion energies between 1.3 and 1.5 $\times 10^{51}$ ergs
 - link: [Koichi et al. 1999](https://ui.adsabs.harvard.edu/abs/1999ApJS..125..439I/abstract)
 
