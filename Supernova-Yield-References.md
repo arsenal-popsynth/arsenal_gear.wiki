@@ -7,7 +7,7 @@
 - link: [Leitherer et al. 1992](https://ui.adsabs.harvard.edu/abs/1992ApJ...401..596L/abstract)
 
 
-## Woosley & Weaver 1995:
+## Woosley & Weaver 1995
 
 - yields for stable isotopes lighter than germanium ejected from stars of metallicities $0, 10^{-4}, 10^{-2}, 0.1, \text{and } 
   1$ times the solar value (not mentioned exactly what this is taken to be in this paper)
@@ -15,14 +15,14 @@
 - link: [Woosley & Weaver 1995](https://ui.adsabs.harvard.edu/abs/1995ApJS..101..181W/abstract)
 
 
-## Koichi et al. 1999:
+## Koichi et al. 1999
 
 - detailed yields for Chandrasekhar mass ($\mathrm{1.38 M_\odot}$) models (Type Ia SNe)
 - 7 different models with explosion energies between 1.3 and 1.5 $\times 10^{51}$ ergs
 - link: [Koichi et al. 1999](https://ui.adsabs.harvard.edu/abs/1999ApJS..125..439I/abstract)
 
 
-## Heger & Woosley 2002:
+## Heger & Woosley 2002
 
 - Nucleosynthesis in Population III stars (metal free)
 - used implicit hydrodynamics code KEPLER for all calculations
@@ -31,7 +31,7 @@
 - I couldn't find the raw data corresponding to explosion energies, but $\text E_\text{expl}$ (kinetic energy at infinity) is given in Figure 1:
 - link:[Heger & Woosley 2002](https://ui.adsabs.harvard.edu/abs/2002ApJ...567..532H/abstract)
 
-## Nomoto et al. 2006:
+## Nomoto et al. 2006
 
 - present nucleosynthesis yields as functions of mass, metallicity, and explosion energy
 - take into account hypernovae (HNe), where the kinetic energy is $\gtrapprox 10 \times 10^{51}$ ergs, as well as faint, lowe energy SNe
@@ -42,7 +42,7 @@
 - link: [Nomoto et al. 2006](https://ui.adsabs.harvard.edu/abs/2006NuPhA.777..424N/abstract)
 
 
-## Woosley & Heger 2015:
+## Woosley & Heger 2015
 
 - pre-supernova evolution of non-rotating stars of solar metallicity between masses of $6.5-13.5 \text{ M}_\odot$
 - $\text{X = 0.711, Y = 0.274, Z = 0.015}$ - Hydrogen mass fraction, helium mass fraction, and metal mass fraction taken to be solar abundance, respectively (from [Lodders (2003)](https://ui.adsabs.harvard.edu/abs/2003ApJ...591.1220L/abstract))
@@ -50,7 +50,7 @@
 - link: [Woosley & Heger 2015](https://ui.adsabs.harvard.edu/abs/2015ApJ...810...34W/abstract)
 
 
-## Sukhbold et al. 2016:
+## Sukhbold et al. 2016
 
 - detailed yield tables, all at solar metallicity
 - includes nucleosynthesis, light curves, explosion energies, and remnant masses
