@@ -27,7 +27,7 @@
 - Nucleosynthesis in Population III stars (metal free)
 - used implicit hydrodynamics code KEPLER for all calculations
 - grid of helium core masses from 65-130 $\text M_\odot$ in 5 $\text M_\odot$ interval for detailed nucleosyntehsis
-- this range of helium core masses corresponds to ~ $\text {140 - 260 M}_\odot$ stars
+- this range of helium core masses corresponds to $\sim\text {140 - 260 M}_\odot$ stars
 - I couldn't find the raw data corresponding to explosion energies, but $\text E_\text{expl}$ (kinetic energy at infinity) is given in Figure 1:
 - link:[Heger & Woosley 2002](https://ui.adsabs.harvard.edu/abs/2002ApJ...567..532H/abstract)
 
