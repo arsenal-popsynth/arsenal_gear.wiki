@@ -57,5 +57,5 @@
 - grid of 200 pre-SN stars with masses from 9 to 120 $\text M_\odot$
 - calculated using KEPLER code, very similar models to Woosley & Heger (2007, 2015), and Sukhbold & Woosley
   (2014)
-- show "islands of explodability" where there was no mass of which below stars would explode as SNe and above collapse directly into BHs
+- show "islands of explodability" where there is no mass of which below stars would explode as SNe and above collapse directly into BHs
 - link: [Sukhbold et al. 2016](https://ui.adsabs.harvard.edu/abs/2010ApJ...724..341H/abstract)
