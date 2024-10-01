@@ -3,7 +3,7 @@
 - stars above 8 $\mathrm{M_\odot}$ explode as supernovae (SNe) with total kinetic energy $10^{51}$ ergs
   (McKee 1990) independent of SN type or metallicity 
 - mass loss given by the stellar mass at central carbon exhaustion in the
-  evolutionary models minus the mass of the remnant (set to 1.4 M$_\odot$)
+  evolutionary models minus the mass of the remnant (set to 1.4 $\text M_\odot$)
 - link: [Leitherer et al. 1992](https://ui.adsabs.harvard.edu/abs/1992ApJ...401..596L/abstract)
 
 
