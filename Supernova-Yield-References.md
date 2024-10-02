@@ -29,6 +29,9 @@
 - grid of helium core masses from 65-130 $\text M_\odot$ in 5 $\text M_\odot$ interval for detailed nucleosyntehsis
 - this range of helium core masses corresponds to $\sim\text {140 - 260 M}_\odot$ stars
 - I couldn't find the raw data corresponding to explosion energies, but $\text E_\text{expl}$ (kinetic energy at infinity) is given in Figure 1:
+
+![](https://s3.amazonaws.com/aasie/images/0004-637X/567/1/532/10_1086_338487_fg1_hr.gif)
+
 - link: [Heger & Woosley 2002](https://ui.adsabs.harvard.edu/abs/2002ApJ...567..532H/abstract)
 
 ## Nomoto et al. 2006
