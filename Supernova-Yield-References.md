@@ -44,6 +44,12 @@
 - the large Zn and Co abundances and the small Mn and Cr abundances observed in very metal-poor stars can be better explained by introducing HNe
 - link: [Nomoto et al. 2006](https://ui.adsabs.harvard.edu/abs/2006NuPhA.777..424N/abstract)
 
+## Heger & Woosley 2007
+
+- explosion energy of Type II SNe around $1.2 \text { B } \pm$ a factor of 2 (Bethe, named after Hans Bethe to represent $10^{51} \text {ergs}$)
+- largest difference for nucleosynthesis between $1.2 \text{ B}$ and $2.4 \text{ B}$ explosions were iron group yields
+- note that a major shortcoming of [Woover & Weasley 1995](https://ui.adsabs.harvard.edu/abs/1995ApJS..101..181W/abstract) was the omission of mass loss for massive stars - mass loss included in this work
+- Masses included in the study were 12–33 solar masses in steps of 1 $\text M_\odot$, plus stars of 35, 40, 45, 50, 55, 60, 70, 80, 100, and 120 $\text M_\odot$—32 stars altogether
 
 ## Woosley & Heger 2015
 
