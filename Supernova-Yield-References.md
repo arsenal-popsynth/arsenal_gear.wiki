@@ -1,4 +1,4 @@
-a quantity referenced often for nucleosynthesis in the innermost ejecta is the electron fraction, $Y_e = \left< Z/A \right>$ in the layers undergoing explosive Si burning. This $Y_e$ is set by the weak interactions in the explosively burning layers, i.e., electron and positron captures, decays, and neutrino or anti-neutrino captures ([Fröhlich et al. 2006](https://ui.adsabs.harvard.edu/abs/2006ApJ...637..415F/abstract))
+a quantity referenced often for nucleosynthesis in the innermost ejecta is the electron fraction, $Y_e = \left< Z/A \right>$ in the layers undergoing explosive Si burning. This $Y_e$ is set by the weak interactions in the explosively burning layers, i.e., electron and positron captures, decays, and neutrino or anti-neutrino captures (e.g. [Fröhlich et al. 2006](https://ui.adsabs.harvard.edu/abs/2006ApJ...637..415F/abstract))
 
 ## Leitherer et al. 1992
 
