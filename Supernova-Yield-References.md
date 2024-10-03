@@ -50,6 +50,7 @@
 - largest difference for nucleosynthesis between $1.2 \text{ B}$ and $2.4 \text{ B}$ explosions were iron group yields
 - note that a major shortcoming of [Woover & Weasley 1995](https://ui.adsabs.harvard.edu/abs/1995ApJS..101..181W/abstract) was the omission of mass loss for massive stars - mass loss included in this work
 - Masses included in the study were 12–33 solar masses in steps of 1 $\text M_\odot$, plus stars of 35, 40, 45, 50, 55, 60, 70, 80, 100, and 120 $\text M_\odot$—32 stars altogether
+- link: [Heger & Woosley 2007](https://ui.adsabs.harvard.edu/abs/2007PhR...442..269W/abstract)
 
 ## Woosley & Heger 2015
 
