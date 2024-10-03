@@ -1,3 +1,5 @@
+a quantity referenced often for nucleosynthesis in the innermost ejecta is the electron fraction, $Y_e = \left< Z/A \right>$ in the layers undergoing explosive Si burning. This $Y_e$ is set by the weak interactions in the explosively burning layers, i.e., electron and positron captures, decays, and neutrino or anti-neutrino captures ([Fröhlich et al. 2006](https://ui.adsabs.harvard.edu/abs/2006ApJ...637..415F/abstract))
+
 ## Leitherer et al. 1992
 
 - stars above 8 $\mathrm{M_\odot}$ explode as supernovae (SNe) with total kinetic energy $10^{51}$ ergs
@@ -12,6 +14,7 @@
 - yields for stable isotopes lighter than germanium ejected from stars of metallicities $0, 10^{-4}, 10^{-2}, 0.1, \text{and } 
   1$ times the solar value (not mentioned exactly what this is taken to be in this paper)
 - Each star is exploded using a piston to give a specified final kinetic energy at infinity (typically  $\sim 1.2 \times 10^{51}$ ergs)
+- For each star the piston was located at the outer edge of the iron core, which marks the outer extent of the last stage of convective silicon shell burning
 - link: [Woosley & Weaver 1995](https://ui.adsabs.harvard.edu/abs/1995ApJS..101..181W/abstract)
 
 
