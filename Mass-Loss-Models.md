@@ -1,5 +1,7 @@
   In this page we will detail all of the Mass Loss models employed for stellar wind and SNe mass loss by various stellar population synthesis (SPS) codes as well as stellar evolutionary codes. We provide links to the relevant source material where appropriate.
 
+To be described (Lachlan): [New X-Shooting ULLYSES observations](https://arxiv.org/abs/2410.14937) showing no signs of a bi-stability jump in wind mass loss rates.
+
 ## Starburst99
 
 In terms of mass loss the main reference here is [Leitherer et al. 1992](https://ui.adsabs.harvard.edu/abs/1992ApJ...401..596L/abstract)
