@@ -46,10 +46,32 @@ Mass loss rate: For SSE, from change in mass. For BSE, from output file. <br>
 SN rate: - <br>
 Yields: None
 ***
-
-
-Code name | User manual | Single star model | Pre-computed SSP | IMF | Binary fraction | Mass ratio distribution | Period distribution | Eccentricity distribution | Luminosity | Mass loss rate | SN rate | Yields
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-binary c | https://binary_c.gitlab.io/binary_c.html | Based on a modified version of SSE (Hurley et al. 2000) | No | Upper mass limit? | - | - | - | - | Bolometric luminosity | From change in mass | - | Full nucleosynthesis
-SeBa | https://github.com/amusecode/SeBa | Based on Eggleton’s models | No | Up to 1000 M@import url('https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css')⊙_{\odot}⊙​ | - | - | - | - | Bolometric luminosity | From change in mass | - | None
-
+## binary_c
+Reference paper: To add (Claude) <br>
+User manual: [binary_c](https://binary_c.gitlab.io/binary_c.html) <br>
+Pre-computed SSP: No (?) <br>
+Single star model: Based on a modified version of SSE (Hurley et al. 2000)  <br>
+IMF: Upper mass limit? <br>
+Binary fraction: - <br>
+Mass ratio distribution: -  <br>
+Period distribution: - <br>
+Eccentricity distirbution: - <br>
+Luminosity: Bolometric luminosity <br>
+Mass loss rate: From change in mass <br>
+SN rate: - <br>
+Yields: Full nucleosynthesis
+***
+## SeBa
+Reference paper: To add (Claude) <br>
+User manual: [README](https://github.com/amusecode/SeBa) <br>
+Pre-computed SSP: No <br>
+Single star model: Based on Eggleton’s models  <br>
+IMF: Up to 1000 MSun <br>
+Binary fraction: - <br>
+Mass ratio distribution: - <br>
+Period distribution: - <br>
+Eccentricity distirbution: - <br>
+Luminosity: Bolometric luminosity <br>
+Mass loss rate: From change in mass <br>
+SN rate: - <br>
+Yields: None
