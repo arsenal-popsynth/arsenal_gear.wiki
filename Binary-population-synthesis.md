@@ -5,13 +5,20 @@ Reference paper: [Elridge, Stanway et al. 2017](https://ui.adsabs.harvard.edu/ab
 User manual: [BPASS v2.1](https://bpass.auckland.ac.nz/8/files/bpassv2_1_manual.pdf) <br>
 Pre-computed SSP: Yes <br>
 Single star model: Cambridge Stellar Evolution Code (STARS, 1D). Based on Eggleton’s models. <br>
-IMF: -1.3 for 0.1-0.5 M@import url('https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css')⊙_{\odot}⊙​﻿-2.35 for 0.5-300 M@import url('https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css')⊙_{\odot}⊙​ <br>
+IMF: -1.3 for 0.1-0.5 MSun, ​﻿-2.35 for 0.5-300 MSun​ <br>
+Binary fraction: 100% at all masses, can be diluted with single stars if needed <br>
+Mass ratio distribution: Uniform from 0.1 to 0.9 <br>
+Period distribution: Log-uniform over log (P [days]) = 0 - 4 <br>
+Eccentricity distirbution: Circular orbits only <br>
+Luminosity: SED and ionizing flux — are bolometric luminosities available? <br>
+Mass loss rate: Enerngy output from winds <br>
+SN rate: Core-collapse SN rate <br>
+Yields: X, Y , X yields from SN and winds
 ***
 
 
 Code name | User manual | Single star model | Pre-computed SSP | IMF | Binary fraction | Mass ratio distribution | Period distribution | Eccentricity distribution | Luminosity | Mass loss rate | SN rate | Yields
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-BPASS | https://bpass.auckland.ac.nz/8/files/bpassv2_1_manual.pdf | Cambridge Stellar Evolution Code (STARS, 1D). Based on Eggleton’s models. | Yes | -1.3 for 0.1-0.5 M@import url('https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css')⊙_{\odot}⊙​﻿-2.35 for 0.5-300 M@import url('https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css')⊙_{\odot}⊙​ | 100% binary fraction at all masses | Uniform | Log-uniform over log (P [days]) = 0 - 4 | Circular orbits only | SED and ionizing flux — are bolometric luminosities available? | Energy output from winds | Core-collapse SN rate | X, Y, Z yields from SN and winds
 binary c | https://binary_c.gitlab.io/binary_c.html | Based on a modified version of SSE (Hurley et al. 2000) | No | Upper mass limit? | - | - | - | - | Bolometric luminosity | From change in mass | - | Full nucleosynthesis
 SeBa | https://github.com/amusecode/SeBa | Based on Eggleton’s models | No | Up to 1000 M@import url('https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css')⊙_{\odot}⊙​ | - | - | - | - | Bolometric luminosity | From change in mass | - | None
 POSYDON | https://posydon.org/docs/v1.0.0/index.html | Interpolation from grid of MESA models | Yes (?) Single system pre-computed models | M@import url('https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css')1_11​﻿ = 6.2-120 M@import url('https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css')⊙_{\odot}⊙​ | - | Uniform, 0.05-0.95 | Log-uniform over P [days] = 0.7 -  6105 | Circular orbits only | Bolometric luminosity | From change in mass (?) | - | None
