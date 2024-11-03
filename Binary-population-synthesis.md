@@ -2,7 +2,10 @@ References about binary population synthesis models go here. Currently, most cod
 
 ## BPASS
 Reference paper: [Elridge, Stanway et al. 2017](https://ui.adsabs.harvard.edu/abs/2017PASA...34...58E/abstract) <br>
-User manual: [BPASS v2.1](https://bpass.auckland.ac.nz/8/files/bpassv2_1_manual.pdf) 
+User manual: [BPASS v2.1](https://bpass.auckland.ac.nz/8/files/bpassv2_1_manual.pdf) <br>
+Pre-computed SSP: Yes <br>
+Single star model: Cambridge Stellar Evolution Code (STARS, 1D). Based on Eggleton’s models. <br>
+IMF: -1.3 for 0.1-0.5 M@import url('https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css')⊙_{\odot}⊙​﻿-2.35 for 0.5-300 M@import url('https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css')⊙_{\odot}⊙​ <br>
 ***
 
 
