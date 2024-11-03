@@ -24,7 +24,7 @@ Yields: None
 **User manual**: [BPASS v2.1](https://bpass.auckland.ac.nz/8/files/bpassv2_1_manual.pdf) <br>
 BPASS data can be accessed directly from Python with [Hoki](https://ui.adsabs.harvard.edu/abs/2020JOSS....5.1987S/abstract)
 
-**Single star model**: Cambridge Stellar Evolution Code (STARS, 1D). Based on Eggleton’s models. <br>
+**Single star model**: Originally based on the 1D models by [Eggleton 1971](https://ui.adsabs.harvard.edu/abs/1971MNRAS.151..351E/abstract). The version used in BPASS is from [Elridge, Izzard & Tout (2008)](https://ui.adsabs.harvard.edu/abs/2008MNRAS.384.1109E/abstract) (*I will add details - Claude*) <br>
 
 **Pre-computed stellar population**: Yes <br>
 *See overview in table below, taken from the BPASS v2.1 reference paper*
