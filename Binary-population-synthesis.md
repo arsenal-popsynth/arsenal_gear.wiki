@@ -24,10 +24,11 @@ Yields: None
 **User manual**: [BPASS v2.1](https://bpass.auckland.ac.nz/8/files/bpassv2_1_manual.pdf) <br>
 BPASS data can be accessed directly from Python with [Hoki](https://ui.adsabs.harvard.edu/abs/2020JOSS....5.1987S/abstract)
 
-**Single star model**: Originally based on the 1D models by [Eggleton 1971](https://ui.adsabs.harvard.edu/abs/1971MNRAS.151..351E/abstract). The version used in BPASS is from [Elridge, Izzard & Tout (2008)](https://ui.adsabs.harvard.edu/abs/2008MNRAS.384.1109E/abstract) (*I will add details - Claude*) <br>
+**Single star model**: STARS, originally based on the 1D models by [Eggleton 1971](https://ui.adsabs.harvard.edu/abs/1971MNRAS.151..351E/abstract). The version used in BPASS is from [Elridge, Izzard & Tout (2008)](https://ui.adsabs.harvard.edu/abs/2008MNRAS.384.1109E/abstract) (*I will add details - Claude*) <br>
 
 **Pre-computed stellar population**: Yes <br>
-*See overview in table below, taken from the BPASS v2.1 reference paper*
+*See overview in table below, taken from the BPASS v2.1 reference paper. For each initial Z, X and Y are calculated from X = 0.75 − 2.5Z and
+Y = 0.25 + 1.5Z.*
 
 <img width="1036" alt="Screenshot 2024-11-03 at 13 22 07" src="https://github.com/user-attachments/assets/4418f76d-af80-4497-855f-596d1dfd4351"> <br>
 
@@ -38,7 +39,11 @@ Period distribution: Log-uniform over log (P [days]) = 0 - 4 <br>
 Eccentricity distirbution: Circular orbits only <br>
 
 Luminosity: SED and ionizing flux — are bolometric luminosities available? <br>
-Mass loss rate: Enerngy output from winds <br>
+**Mass loss rate**: Wind mass loss rates for OB and WR winds, no AGB winds <br>
+* [Vink, de Koter, & Lamers (2001)](https://ui.adsabs.harvard.edu/abs/2001A%26A...369..574V/abstract) for OB stars and their metallicity dependence <br>
+* [Nugis & Lamers (2000)](https://ui.adsabs.harvard.edu/abs/2000A%26A...360..227N/abstract) for WR stars, identified if surface hydrogen abundance below 40% and temperature above 10^4 K, same metallicity dependence as above <br>
+* [De Jager, Nieuwenhuijzen, & van der Hucht (1988)](https://ui.adsabs.harvard.edu/abs/1988A%26AS...72..259D/abstract) for stars with spectral types A and later <br/>
+
 SN rate: Core-collapse SN rate <br>
 Yields: X, Y , X yields from SN and winds
 ***
