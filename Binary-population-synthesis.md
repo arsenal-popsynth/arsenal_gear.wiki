@@ -4,13 +4,16 @@ References about binary population synthesis models go here. Currently, most cod
 ## POSYDON
 Reference paper: To add (Claude) <br>
 User manual: https://posydon.org/docs/v1.0.0/index.html <br>
-Pre-computed SSP: Yes (?) - Single system pre-computed models <br>
+
 Single star model: Interpolation from grid of MESA models <br>
+
+Pre-computed SSP: Yes (?) - Single system pre-computed models <br>
 IMF: M1 between 6.2 and 120 MSun <br>
 Binary fraction: N/A <br>
 Mass ratio distribution: Uniform, 0.05-0.95 <br>
 Period distribution: Log-uniform over P [days] = 0.7 -  6105 <br>
 Eccentricity distirbution: Circular orbits only <br>
+
 Luminosity: Bolometric luminosity <br>
 Mass loss rate: From change in mass (?) <br>
 SN rate: ? <br>
