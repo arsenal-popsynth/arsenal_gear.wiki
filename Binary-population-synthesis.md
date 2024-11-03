@@ -20,11 +20,12 @@ SN rate: ? <br>
 Yields: None
 ***
 ## BPASS
-**Reference paper**: [Elridge, Stanway et al. 2017](https://ui.adsabs.harvard.edu/abs/2017PASA...34...58E/abstract) <br>
+**Reference paper**: [Eldridge, Stanway et al. 2017](https://ui.adsabs.harvard.edu/abs/2017PASA...34...58E/abstract) <br>
 **User manual**: [BPASS v2.1](https://bpass.auckland.ac.nz/8/files/bpassv2_1_manual.pdf) <br>
 BPASS data can be accessed directly from Python with [Hoki](https://ui.adsabs.harvard.edu/abs/2020JOSS....5.1987S/abstract)
 
 **Single star model**: STARS, originally based on the 1D models by [Eggleton 1971](https://ui.adsabs.harvard.edu/abs/1971MNRAS.151..351E/abstract). The version used in BPASS is from [Elridge, Izzard & Tout (2008)](https://ui.adsabs.harvard.edu/abs/2008MNRAS.384.1109E/abstract) (*I will add details - Claude*) <br>
+During the evolution of the primary, the companion is evolved with the rapid single star stellar evolution models of [Hurley et al. (2002)](https://ui.adsabs.harvard.edu/abs/2002MNRAS.329..897H/abstract). 
 
 **Pre-computed stellar population**: Yes <br>
 *See overview in table below, taken from the BPASS v2.1 reference paper. For each initial Z, X and Y are calculated from X = 0.75 − 2.5Z and
@@ -44,7 +45,10 @@ Luminosity: SED and ionizing flux — are bolometric luminosities available? <br
 * [Nugis & Lamers (2000)](https://ui.adsabs.harvard.edu/abs/2000A%26A...360..227N/abstract) for WR stars, identified if surface hydrogen abundance below 40% and temperature above 10^4 K, same metallicity dependence as above <br>
 * [De Jager, Nieuwenhuijzen, & van der Hucht (1988)](https://ui.adsabs.harvard.edu/abs/1988A%26AS...72..259D/abstract) for stars with spectral types A and later <br/>
 
-SN rate: Core-collapse SN rate <br>
+**SN rate**: Core-collapse SN rate (?) - Optimized to calculate CC SNe; also provides rates from type Ia SNe but state that they are not the most precise <br>
+* CCSNe take place if the CO core mass is above 1.38 MSun and the total stellar mass above 1.5 MSun <br>
+* Remnant mass calculated from the amount of mass than can be unbound with 10^51 ergs of energy; NSs are assumed to have a mass of 1.4 MSun and BHs to have a mass above 3 MSun <br>
+* If the He core mass is between 64 and 133 MSun, a PISN SNe is assumed and there is no remnant ([see Heger & Woolsey 2002](https://ui.adsabs.harvard.edu/abs/2002ApJ...567..532H/abstract)) <br/>
 Yields: X, Y , X yields from SN and winds
 ***
 ## COMPAS
