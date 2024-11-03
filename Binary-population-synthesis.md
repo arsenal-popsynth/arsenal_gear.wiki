@@ -4,7 +4,7 @@ References about binary population synthesis models go here. Currently, most cod
 ## POSYDON
 Reference paper: To add (Claude) <br>
 User manual: https://posydon.org/docs/v1.0.0/index.html <br>
-Pre-computed SSP: Yes (?) Single system pre-computed models <br>
+Pre-computed SSP: Yes (?) - Single system pre-computed models <br>
 Single star model: Interpolation from grid of MESA models <br>
 IMF: M1 between 6.2 and 120 MSun <br>
 Binary fraction: N/A <br>
@@ -31,11 +31,25 @@ Mass loss rate: Enerngy output from winds <br>
 SN rate: Core-collapse SN rate <br>
 Yields: X, Y , X yields from SN and winds
 ***
+## COMPAS
+Reference paper: To add (Claude) <br>
+User manual: [COMPAS](https://compas.readthedocs.io/en/latest/) <br>
+Pre-computed SSP: Yes (?) - Single system pre-computed models <br>
+Single star model: SSE (Hurley et al. 2000)  <br>
+IMF: Up to 150 MSun, default grid starts at 6 MSun <br>
+Binary fraction: 100% at all masses, can be diluted with single stars if needed <br>
+Mass ratio distribution: Uniform, 0.01-1.0  <br>
+Period distribution: Log-uniform in semi-major axis, over a [AU] = 0.01-1000 <br>
+Eccentricity distirbution: Initially circular orbits only for default, other distributions available <br>
+Luminosity: Bolometric luminosity <br>
+Mass loss rate: For SSE, from change in mass. For BSE, from output file. <br>
+SN rate: - <br>
+Yields: None
+***
 
 
 Code name | User manual | Single star model | Pre-computed SSP | IMF | Binary fraction | Mass ratio distribution | Period distribution | Eccentricity distribution | Luminosity | Mass loss rate | SN rate | Yields
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 binary c | https://binary_c.gitlab.io/binary_c.html | Based on a modified version of SSE (Hurley et al. 2000) | No | Upper mass limit? | - | - | - | - | Bolometric luminosity | From change in mass | - | Full nucleosynthesis
 SeBa | https://github.com/amusecode/SeBa | Based on Eggleton’s models | No | Up to 1000 M@import url('https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css')⊙_{\odot}⊙​ | - | - | - | - | Bolometric luminosity | From change in mass | - | None
-COMPAS | https://compas.readthedocs.io/en/latest/ | SSE (Hurley et al. 2000) | Yes (?)Single system pre-computer models | Up to 150 M@import url('https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css')⊙_{\odot}⊙​﻿For default grid, M@import url('https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css')1_11​﻿ starts at 6 M@import url('https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css')⊙_{\odot}⊙​ | 100% | Uniform, 0.01-1.0 | Log-uniform in semi-major axis, over a [AU] = 0.01-1000 | Initially circular orbits only for default, other distributions available | Bolometric luminosity | For SSE, from change in mass. For BSE, from output file. | - | None
 
