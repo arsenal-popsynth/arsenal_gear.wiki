@@ -2,7 +2,7 @@ References about binary population synthesis models go here. Currently, most cod
 
 ## BPASS
 Reference paper: [Elridge, Stanway et al. 2017](https://ui.adsabs.harvard.edu/abs/2017PASA...34...58E/abstract)
-***
+*
 User manual: [BPASS v2.1](https://bpass.auckland.ac.nz/8/files/bpassv2_1_manual.pdf) 
 ***
 
