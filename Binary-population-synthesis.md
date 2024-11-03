@@ -1,4 +1,4 @@
-References about binary population synthesis models go here. Currently, most codes including binaries are based on the observations compiled by [Moe & di Stefano (2017)](https://ui.adsabs.harvard.edu/abs/2017ApJS..230...15M/abstract).
+References about binary population synthesis models go here. Currently, many codes including binaries are based on the observations compiled by [Moe & di Stefano (2017)](https://ui.adsabs.harvard.edu/abs/2017ApJS..230...15M/abstract). There is a detailed discussion in [Stanway & Elridge 2023](https://ui.adsabs.harvard.edu/abs/2023MNRAS.522.4430S/abstract) of the stellar mass above which a population fully samples a distribution of binaries; this may be useful to decide/recommend when pre-computed populations should be used versus when an IMF and distribution of binaries should be sampled. 
 
 ***
 ## POSYDON
@@ -20,13 +20,17 @@ SN rate: ? <br>
 Yields: None
 ***
 ## BPASS
-Reference paper: [Elridge, Stanway et al. 2017](https://ui.adsabs.harvard.edu/abs/2017PASA...34...58E/abstract) <br>
-User manual: [BPASS v2.1](https://bpass.auckland.ac.nz/8/files/bpassv2_1_manual.pdf) <br>
+**Reference paper**: [Elridge, Stanway et al. 2017](https://ui.adsabs.harvard.edu/abs/2017PASA...34...58E/abstract) <br>
+**User manual**: [BPASS v2.1](https://bpass.auckland.ac.nz/8/files/bpassv2_1_manual.pdf) <br>
 BPASS data can be accessed directly from Python with [Hoki](https://ui.adsabs.harvard.edu/abs/2020JOSS....5.1987S/abstract)
 
-Single star model: Cambridge Stellar Evolution Code (STARS, 1D). Based on Eggleton’s models. <br>
+**Single star model**: Cambridge Stellar Evolution Code (STARS, 1D). Based on Eggleton’s models. <br>
 
-Pre-computed stellar population: Yes <br>
+**Pre-computed stellar population**: Yes <br>
+*See overview in table below, taken from the BPASS v2.1 reference paper*
+
+<img width="1036" alt="Screenshot 2024-11-03 at 13 22 07" src="https://github.com/user-attachments/assets/4418f76d-af80-4497-855f-596d1dfd4351"> <br>
+
 IMF: -1.3 for 0.1-0.5 MSun, ​﻿-2.35 for 0.5-300 MSun​ <br>
 Binary fraction: 100% at all masses, can be diluted with single stars if needed <br>
 Mass ratio distribution: Uniform from 0.1 to 0.9 <br>
