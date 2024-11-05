@@ -112,3 +112,9 @@ Luminosity: Bolometric luminosity <br>
 Mass loss rate: From change in mass <br>
 SN rate: - <br>
 Yields: None
+
+## COSMIC
+
+## METISSE
+
+## BSE
