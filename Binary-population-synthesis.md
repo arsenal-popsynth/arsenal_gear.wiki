@@ -60,7 +60,7 @@ Y = 0.25 + 1.5Z.*
 * Remnant mass calculated from the amount of mass than can be unbound with 10^51 ergs of energy; NSs are assumed to have a mass of 1.4 MSun and BHs to have a mass above 3 MSun <br>
 * If the He core mass is between 64 and 133 MSun, a PISN SNe is assumed and there is no remnant ([see Heger & Woolsey 2002](https://ui.adsabs.harvard.edu/abs/2002ApJ...567..532H/abstract)) <br/>
 
-**Yields**: X, Y , X yields from SN and winds (not sure what model used for yields - to check)
+**Yields**: X, Y , Z yields from SN and winds (not sure what model used for yields - to check)
 ***
 ## COMPAS
 ***Output optimized for compact objects and gravitational waves*** <br>
