@@ -3,10 +3,10 @@ References about binary population synthesis models go here. Currently, many cod
 ***
 ## POSYDON
 ***Output optimized for compact objects and gravitational waves*** <br>
-Reference paper: [Fragos et al. (2023)](https://ui.adsabs.harvard.edu/abs/2023ApJS..264...45F/abstract), second release (in preparation) will include metallicity (source: recent talk at CITA) <br>
+Reference paper: [Fragos et al. (2023)](https://ui.adsabs.harvard.edu/abs/2023ApJS..264...45F/abstract), [Andrews et al. (2024, pre-print)](https://ui.adsabs.harvard.edu/abs/2024arXiv241102376A/abstract) (in preparation) includes different metallicities <br>
 User manual: [POSYDON v1.1.0](https://posydon.org/docs/v1.0.0/index.html) <br>
 
-**Single star model**: Interpolation from grid of [MESA](https://ui.adsabs.harvard.edu/abs/2019ApJS..243...10P/abstract) models at ZSun.<br>
+**Single star model**: Interpolation from grid of [MESA](https://ui.adsabs.harvard.edu/abs/2019ApJS..243...10P/abstract) models<br>
 
 **Pre-computed SSP**: The population from the code release paper nominally available (see [website](https://posydon.org/docs/v1.0.0/data/data.html)) but the page is under construction. POSYDON can also be used to generate our own population from the available models. The default parameters are described below.<br>
 **IMF**: [Kroupa (2001)](https://ui.adsabs.harvard.edu/abs/2001MNRAS.322..231K/abstract) IMF between 7 and 150 MSun for the primary<br>
@@ -82,7 +82,7 @@ Y = 0.25 + 1.5Z.*
 **Mass loss rate**: For SSE, from change in mass. For BSE, from output file. <br>
 * Wind mass loss rates from Vink et al. ([2000](https://ui.adsabs.harvard.edu/abs/2000A%26A...362..295V/abstract), [2001](https://ui.adsabs.harvard.edu/abs/2001A%26A...369..574V/abstract)) <br>
 
-**SN rate**: Can be infered from evolved population <br>
+**SN rate**: Can be inferred from evolved population <br>
 **Yields**: None
 ***
 ## binary_c
@@ -101,20 +101,44 @@ SN rate: - <br>
 Yields: Full nucleosynthesis
 ***
 ## SeBa
-Reference paper: To add (Claude) <br>
-User manual: [README](https://github.com/amusecode/SeBa) <br>
+**Reference paper**: To add (Claude) <br>
+**User manual**: [README](https://github.com/amusecode/SeBa) <br>
 
-Single star model: Based on Eggleton’s models  <br>
+**Single star model**: Based on Eggleton’s models  <br>
 
-Pre-computed SSP: No <br>
+**Pre-computed SSP**: No <br>
 
-Luminosity: Bolometric luminosity <br>
-Mass loss rate: From change in mass <br>
-SN rate: - <br>
-Yields: None
+**Luminosity**: Bolometric luminosity <br>
+**Mass loss rate**: From change in mass <br>
+**SN rate**: - <br>
+**Yields**: None
 
+***
 ## COSMIC
+***Output optimized for compact objects and gravitational waves*** <br>
+Reference paper: [Breivik et al. (2020)](https://ui.adsabs.harvard.edu/abs/2020ApJ...898...71B/abstract) <br>
+User manual: [Github](https://cosmic-popsynth.github.io/COSMIC/) <br>
+*COSMIC is a python package*
 
+**Single star model**: SSE ([Hurley et al. 2000](https://ui.adsabs.harvard.edu/abs/2000MNRAS.315..543H/abstract)), with a modified version of BSE [(Hurley et al. 2002)](https://ui.adsabs.harvard.edu/abs/2002MNRAS.329..897H/abstract) for binary evolution <br>
+
+**Pre-computed SSP**: No <br>
+
+**Luminosity**: Bolometric luminosity for each star <br>
+**Mass loss rate**: From change in mass (?) <br>
+**SN rate**: Can get SN for each system from log <br>
+**Yields**: None
+
+***
 ## METISSE
+***Output optimized for compact objects and gravitational waves*** <br>
+Reference paper: [Agrawal et al. 2023](https://ui.adsabs.harvard.edu/abs/2023MNRAS.525..933A/abstract) <br>
+User manual: [Website](https://metisse.readthedocs.io/en/latest/usage_other.html) <br>
+*METISSE is not a binary evolution/binary population synthesis code, but a framework to use modern stellar tracks with BSE-based codes (it appears to work with BSE and COSMIC so far)*
 
+**Single star model**: [Agrawal et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.497.4549A/abstract) <br>
+
+**Pre-computed SSP**: No <br>
+
+***
 ## BSE
