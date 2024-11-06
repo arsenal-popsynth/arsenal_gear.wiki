@@ -1,5 +1,7 @@
 References about binary population synthesis models go here. Currently, many codes including binaries are based on the observations compiled by [Moe & di Stefano (2017)](https://ui.adsabs.harvard.edu/abs/2017ApJS..230...15M/abstract). There is a detailed discussion in [Stanway & Elridge (2023)](https://ui.adsabs.harvard.edu/abs/2023MNRAS.522.4430S/abstract) of the stellar mass above which a population fully samples a distribution of binaries; this may be useful to decide/recommend when pre-computed populations should be used versus when an IMF and distribution of binaries should be sampled. 
 
+Editorial note (Claude): Looking over the list of codes, I think our default/recommended choice should be BPASS for a fully sampled population and POSYDON for populations where we evolve a list of stars/systems.
+
 ***
 ## POSYDON
 ***Output optimized for compact objects and gravitational waves*** <br>
