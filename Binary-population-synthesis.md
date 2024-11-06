@@ -101,7 +101,7 @@ SN rate: - <br>
 Yields: Full nucleosynthesis
 ***
 ## SeBa
-**Reference paper**: To add (Claude) <br>
+**Reference paper**: Official references are [Portegies Zwart & Verbunt (1996)](https://ui.adsabs.harvard.edu/abs/1996A%26A...309..179P/abstract) and [Toonen, Nelemans & Portegies Zwart (2013)](https://ui.adsabs.harvard.edu/abs/2012A%26A...546A..70T/abstract), however there are several more recent additions to the code <br>
 **User manual**: [README](https://github.com/amusecode/SeBa) <br>
 
 **Single star model**: Based on Eggleton’s models  <br>
@@ -110,7 +110,8 @@ Yields: Full nucleosynthesis
 
 **Luminosity**: Bolometric luminosity <br>
 **Mass loss rate**: From change in mass <br>
-**SN rate**: - <br>
+* Need to parse source code for underlying prescription; for example, the Vink et al. (2000) prescription is used for the winds, but with a pre-factor of 1/3 to account for wind-clumping, following [Björklund et al. 2020](https://ui.adsabs.harvard.edu/abs/2021A%26A...648A..36B/abstract)
+**SN rate**: From change in stellar type <br>
 **Yields**: None
 
 ***
