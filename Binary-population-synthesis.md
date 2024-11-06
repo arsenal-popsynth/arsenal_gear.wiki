@@ -132,8 +132,8 @@ User manual: [Github](https://cosmic-popsynth.github.io/COSMIC/) <br>
 ***
 ## METISSE
 ***Output optimized for compact objects and gravitational waves*** <br>
-Reference paper: [Agrawal et al. 2023](https://ui.adsabs.harvard.edu/abs/2023MNRAS.525..933A/abstract) <br>
-User manual: [Website](https://metisse.readthedocs.io/en/latest/usage_other.html) <br>
+**Reference paper**: [Agrawal et al. 2023](https://ui.adsabs.harvard.edu/abs/2023MNRAS.525..933A/abstract) <br>
+**User manual**: [Website](https://metisse.readthedocs.io/en/latest/usage_other.html) <br>
 *METISSE is not a binary evolution/binary population synthesis code, but a framework to use modern stellar tracks with BSE-based codes (it appears to work with BSE and COSMIC so far)*
 
 **Single star model**: [Agrawal et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.497.4549A/abstract) <br>
@@ -142,3 +142,6 @@ User manual: [Website](https://metisse.readthedocs.io/en/latest/usage_other.html
 
 ***
 ## BSE
+**Reference paper**: [Hurley et al. 2002](https://ui.adsabs.harvard.edu/abs/2002MNRAS.329..897H/abstract) <br>
+**Website**: [Download from Jarrod HUrley's website](https://astronomy.swin.edu.au/~jhurley/bsedload.html)
+*I couldn't find any official user guide, but here is a [quickstart guide](https://web.oapd.inaf.it/mapelli/lecture8_mapelli.pdf) by Michela Mapelli*
