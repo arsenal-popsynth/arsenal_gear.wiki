@@ -12,7 +12,7 @@ a quantity referenced often for nucleosynthesis in the innermost ejecta is the e
 ## Woosley & Weaver 1995
 
 - yields for stable isotopes lighter than germanium ejected from stars of metallicities $0, 10^{-4}, 10^{-2}, 0.1, \text{and } 
-  1$ times the solar value (not mentioned exactly what this is taken to be in this paper)
+  1$ times the solar value (about 0.019 from [Anders & Grevesse (1989)](https://ui.adsabs.harvard.edu/abs/1989GeCoA..53..197A/abstract))
 - Each star is exploded using a piston to give a specified final kinetic energy at infinity, and the standard was taken to be $1.2 \times 10^{51}$ ergs
 - For each star the piston was located at the outer edge of the iron core, which marks the outer extent of the last stage of convective silicon shell burning
 - link: [Woosley & Weaver 1995](https://ui.adsabs.harvard.edu/abs/1995ApJS..101..181W/abstract)
