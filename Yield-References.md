@@ -1,5 +1,6 @@
 It seems like a decent database of yields was compiled as part of [Chempy](https://github.com/jan-rybizki/Chempy) so that will be good to take a look at.
 
+***
 ## NuGrid
 Yields are available for vast majority of interesting elements (and isotopes) tabulated for masses $[1, 1.65, 2, 3, 4, 5, 6, 7, 12, 15, 20, 25]\,M_{\odot}$ and metallicities $[0.02, 0.01, 0.006, 0.001, 0.0001]$. Also includes other interesting features, e.g., super-AGB and accreting white dwarfs. 
 
@@ -26,6 +27,7 @@ Modelling details:
 
 * **Super AGB**: 
 
+***
 ## Limongi & Chieffi (2018)
 Include yields majority of elements (and isotopes) for massive stars [ 13, 15, 20, 25, 30, 40, 60, 80, 120] ${\rm M}_{\odot}$, with initial iron abundance ([Fe/H]) [0, -1, -2, -3], and three different models for stellar rotation [0, 150, 300] km/s. 
 
@@ -39,7 +41,7 @@ Release paper: [Limongi & Chieffi (2018)](https://ui.adsabs.harvard.edu/abs/2018
 
 * **Core-collapse SNe**: The recommended set of yields is calibrated by assuming that stars eject $0.07\,{\rm M}_{\odot}$ of $^{56}\rm Ni$ unless undergoing direct collapse to black hole (stellar mass $>25\,{\rm M}_{\odot}$).  
 
-
+***
 ## Seitenzahl et al. (2013)
 
 Yields from SNe type Ia, including metallicity dependence [0.01, 0.1, 0.5, 1.0] ${\rm Z}_{\odot}$.
