@@ -6,7 +6,7 @@ Editorial note (Claude): Looking over the list of codes, I think our default/rec
 ## POSYDON
 ***Output optimized for compact objects and gravitational waves*** <br>
 Reference paper: [Fragos et al. (2023)](https://ui.adsabs.harvard.edu/abs/2023ApJS..264...45F/abstract), [Andrews et al. (2024, pre-print)](https://ui.adsabs.harvard.edu/abs/2024arXiv241102376A/abstract) (in preparation) includes different metallicities <br>
-User manual: [POSYDON v1.1.0](https://posydon.org/docs/v1.0.0/index.html) <br>
+User manual: [POSYDON v1.0.4](https://posydon.org/docs/v1.0.4/index.html) <br>
 
 **Single star model**: Interpolation from grid of [MESA](https://ui.adsabs.harvard.edu/abs/2019ApJS..243...10P/abstract) models<br>
 
